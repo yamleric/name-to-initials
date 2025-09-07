@@ -1,0 +1,91 @@
+# 默认忽略的文件
+/shelf/
+/workspace.xml
+
+
+# 基础操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IntelliJ IDEA 项目文件
+# 忽略所有的 .iml 文件（模块文件，通常不推荐提交）
+*.iml
+*.ipr
+*.iws
+
+# 但可以保留项目结构文件
+!.idea/
+.idea/*
+# 除了以下几个重要的项目配置文件，这些应该被共享
+!.idea/codeStyles/
+!.idea/codeStyles/codeStyleConfig.xml
+!.idea/inspectionProfiles/
+!.idea/inspectionProfiles/Project_Default.xml
+!.idea/encodings.xml
+!.idea/scopes/
+!.idea/scopes/scopeSettings.xml
+!.idea/dataSources.xml
+!.idea/dataSources.local.xml
+!.idea/shelf/
+
+# 忽略工作区设置（包含个人偏好）
+workspace.xml
+# 忽略任务上下文
+tasks.xml
+# 忽略用户界面设置
+uiDesigner.xml
+# 忽略 gradle.xml（如果使用Maven）
+gradle.xml
+
+# 编译输出
+target/
+build/
+out/
+production/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# 日志文件
+*.log
+logs/
+
+# 依赖包（如果是Maven，target/已经包含了）
+lib/
+libs/
+
+# 包文件
+*.zip
+*.tar.gz
+*.rar
+
+# 虚拟机和IDE备份文件
+*.vmoptions
+*.backup
+*.bak
+
+# Maven 包装器（如果需要可以提交，但通常建议忽略）
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# 其他
+**/classes/
+**/generated/
+.apollo/
+.attach_pid*
+.coverage
+.idea_modules/
+.metadata/
+.scannerwork/
+.settings/
+.springBeans
